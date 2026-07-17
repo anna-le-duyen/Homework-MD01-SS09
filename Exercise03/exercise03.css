@@ -1,0 +1,380 @@
+/* ==========================================================================
+   1. RESET CSS MẶC ĐỊNH & HỆ MÀU FLAT UI CỦA BESNIK
+   ========================================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #12141d;
+  overflow-x: hidden;
+  line-height: 1.4;
+}
+
+.container {
+  width: 100%;
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ==========================================================================
+   2. THANH ĐIỀU HƯỚNG (HEADER STYLES)
+   ========================================================================== */
+.header {
+  padding: 24px 0;
+  width: 100%;
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 800;
+  color: #12141d;
+  display: flex;
+  align-items: center;
+}
+
+.logo-icon {
+  background-color: #12141d;
+  color: #ffffff;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+.logo span {
+  color: #00b4d8; /* Dấu chấm xanh ngọc nhấn thương hiệu */
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.navbar ul li a {
+  color: #6c757d;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.navbar ul li a.active, .navbar ul li a:hover {
+  color: #12141d;
+  font-weight: 600;
+}
+
+.header-cta {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.btn-signin {
+  color: #12141d;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+/* Nút Sign up viền xanh ngọc */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+.btn-signup {
+  border: 1px solid #00b4d8;
+  color: #00b4d8;
+  padding: 10px 24px;
+  border-radius: 6px;
+}
+
+.btn-signup:hover {
+  background-color: #00b4d8;
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   3. KHỐI KHU VỰC HERO BIỂU NGỮ CHÍNH
+   ========================================================================== */
+.hero-section {
+  padding: 40px 0 60px 0;
+}
+
+.hero-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+/* --- Cột bên trái: Toàn bộ vùng chữ --- */
+.hero-text-area {
+  flex: 1;
+}
+
+.badge {
+  color: #ff7052; /* Màu cam nhạt của nhãn phụ */
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  font-size: 54px;
+  font-weight: 800;
+  line-height: 1.15;
+  color: #12141d;
+  margin-bottom: 22px;
+  letter-spacing: -1px;
+}
+
+.hero-subtitle {
+  font-size: 15px;
+  color: #9298a0;
+  line-height: 1.6;
+  margin-bottom: 35px;
+  max-width: 440px;
+}
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Nút Get Started màu xanh ngọc phẳng */
+.btn-get-started {
+  background-color: #00b4d8;
+  color: #ffffff;
+  padding: 14px 32px;
+  border-radius: 10px;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(0, 180, 216, 0.15);
+}
+
+.btn-get-started:hover {
+  background-color: #0096b4;
+}
+
+/* Nút tròn xem video mũi tên xanh */
+.btn-play {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: none;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  color: #00b4d8;
+  font-size: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+/* --- Cột bên phải: Ảnh và khối thẻ bay đè tuyệt đối --- */
+.hero-image-area {
+  flex: 1.1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.main-image-box {
+  position: relative; /* Kỹ thuật khóa tọa độ định vị cốt lõi */
+  background-color: #e3f7f7; /* Khối nền xanh mờ sau lưng ảnh cô giáo */
+  border-radius: 30px;
+  padding: 20px 40px 0 40px;
+}
+
+.hero-girl-img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  display: block;
+}
+
+/* Định dạng cấu trúc bảng tính năng nổi bọc bóng đổ mịn */
+.floating-card {
+  position: absolute;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  padding: 14px;
+}
+
+/* Khối lượng khóa học Courses (Trái trên) */
+.card-courses {
+  top: 15%;
+  left: -30px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 130px;
+}
+
+.icon-box-red {
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background-color: #ffebeb;
+  color: #ff5252;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 14px;
+}
+
+.card-num { font-size: 14px; font-weight: 800; color: #12141d; }
+.card-txt { font-size: 11px; color: #9298a0; font-weight: 500; }
+
+/* Khối Schedules lịch học (Trái dưới) */
+.card-schedules {
+  bottom: 20%;
+  left: -50px;
+  width: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sched-title { font-size: 11px; font-weight: 700; color: #12141d; }
+.sched-lines { display: flex; flex-direction: column; gap: 5px; }
+.sched-lines span { height: 4px; border-radius: 2px; display: block; }
+.line-red { background-color: #ff5252; width: 40px; }
+.line-gray { background-color: #f0f2f5; width: 60px; }
+
+/* Khối học viên Active Students (Phải dưới) */
+.card-students {
+  bottom: 12%;
+  right: 20px;
+  width: 165px;
+}
+
+.stud-title { font-size: 10px; font-weight: 700; color: #12141d; margin-bottom: 6px; }
+.stud-avatar-row { display: flex; align-items: center; }
+.stud-avatar-row img { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid #ffffff; margin-right: -6px; }
+.avatar-more { width: 24px; height: 24px; border-radius: 50%; background-color: #00b4d8; color: #ffffff; font-size: 8px; font-weight: 700; display: flex; justify-content: center; align-items: center; border: 1.5px solid #ffffff; }
+
+/* ==========================================================================
+   4. KHỐI KHU VỰC TÍNH NĂNG PHÍA DƯỚI (FEATURES)
+   ========================================================================== */
+.features-section {
+  padding: 60px 0;
+}
+
+.features-tag {
+  color: #9298a0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.section-title {
+  font-size: 34px;
+  font-weight: 800;
+  color: #12141d;
+  margin-bottom: 14px;
+  max-width: 500px;
+  letter-spacing: -0.5px;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #9298a0;
+  max-width: 550px;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   5. GIAO DIỆN ĐIỆN THOẠI CHUẨN PIXEL (MOBILE RESPONSIVE)
+   ========================================================================== */
+@media screen and (max-width: 768px) {
+  .header-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .navbar ul {
+    gap: 18px;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    gap: 50px;
+    text-align: center;
+  }
+
+  .hero-text-area {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .hero-buttons {
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .btn-get-started {
+    width: 100%;
+    text-align: center;
+  }
+
+  .hero-image-area {
+    width: 100%;
+    justify-content: center;
+    padding: 0 20px;
+  }
+
+  .main-image-box {
+    max-width: 100%;
+    padding: 20px 20px 0 20px;
+  }
+
+  /* Co gọn tọa độ bảng nổi chống tràn lề màn hình hẹp dọc */
+  .card-courses { left: -10px; }
+  .card-schedules { left: -20px; bottom: 15%; }
+  .card-students { right: -10px; bottom: 8%; }
+
+  .section-title {
+    font-size: 26px;
+    text-align: center;
+    margin: 0 auto 10px auto;
+  }
+
+  .section-subtitle {
+    text-align: center;
+    margin: 0 auto;
+  }
+}

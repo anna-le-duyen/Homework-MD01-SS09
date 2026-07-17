@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Education Platform Website</title>
+  <link rel="stylesheet" href="./exercise02.css">
+</head>
+<body>
+
+  <!-- ================= 1. THANH ĐIỀU HƯỚNG (HEADER) ================= -->
+  <header class="header">
+    <div class="container header-container">
+      <div class="logo">Lesson<span>.</span></div>
+      <nav class="navbar">
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">Courses</a></li>
+          <li><a href="#">Pricing</a></li>
+          <li><a href="#">Reviews</a></li>
+        </ul>
+      </nav>
+      <div class="header-cta">
+        <a href="#" class="btn btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= 2. KHỐI BIỂU NGỮ CHÍNH (HERO SECTION) ================= -->
+  <section class="hero-section">
+    <div class="container hero-container">
+      
+      <!-- Cột trái: Hình ảnh kèm thẻ danh mục nổi đè lên -->
+      <div class="hero-image-area">
+        <div class="main-image-box">
+          <img src="https://img.freepik.com/hinh-chup-mien-phi/sinh-vien-deo-tai-nghe-mau-do-y-tuong-hoc-truc-tuyen_23-2148552237.jpg" alt="Student" class="hero-student-img">
+          
+          <!-- Khối danh mục nhỏ đè lên góc phải dưới của ảnh -->
+          <div class="floating-categories">
+            <div class="category-badge">
+              <span class="badge-icon icon-orange">📐</span>
+              <div>
+                <p class="badge-count">20 Courses</p>
+                <p class="badge-name">UI/UX Design</p>
+              </div>
+            </div>
+            <div class="category-badge">
+              <span class="badge-icon icon-purple">💻</span>
+              <div>
+                <p class="badge-count">20 Courses</p>
+                <p class="badge-name">Development</p>
+              </div>
+            </div>
+            <div class="category-badge">
+              <span class="badge-icon icon-pink">🎯</span>
+              <div>
+                <p class="badge-count">30 Courses</p>
+                <p class="badge-name">Marketing</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cột phải: Văn bản giới thiệu và thống kê -->
+      <div class="hero-text-area">
+        <h1 class="hero-title">Learn without limits and spread knowledge.</h1>
+        <p class="hero-subtitle">
+          Build new skills for that "this is my year" feeling with courses, certificates, and degrees from world-class universities and companies.
+        </p>
+        
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-orange">See Courses</a>
+          <a href="#" class="btn btn-video"><span class="play-icon">▶</span> Watch Video</a>
+        </div>
+
+        <!-- Khối thống kê chỉ số -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h2>50K</h2>
+            <p>Students</p>
+          </div>
+          <div class="stat-item">
+            <h2>70+</h2>
+            <p>Courses</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= 3. KHỐI KHÓA HỌC PHỔ BIẾN (COURSES SECTION) ================= -->
+  <section class="courses-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">Our popular courses</h2>
+          <p class="section-subtitle">Build new skills with new trendy courses and shine for the next future career.</p>
+        </div>
+        <!-- Nút mũi tên chuyển slide -->
+        <div class="slider-arrows">
+          <button class="arrow-btn disabled">◀</button>
+          <button class="arrow-btn active">▶</button>
+        </div>
+      </div>
+
+      <!-- Lưới chứa 3 ảnh khóa học thật tương ứng theo Figma -->
+      <div class="courses-grid">
+        <article class="course-card">
+          <div class="course-img-placeholder">
+            <img src="https://hoctot.hocmai.vn/wp-content/uploads/2018/06/Bi-kip-lam-bai-thi-trac-nghiem-tieng-anh-3.jpg" alt="UI/UX Design Course">
+          </div>
+        </article>
+        <article class="course-card">
+          <div class="course-img-placeholder">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSWCw37xwg5UB_cRo0PKT5hYBzEzAFZTEkNk71ywrA9WQ&s=10" alt="Photography Course">
+          </div>
+        </article>
+        <article class="course-card">
+          <div class="course-img-placeholder">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS4QtluYuvojOkxt1B2lLDzRmBIMy3d-qQxEk0g_siKg&s=10" alt="Sketching Course">
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>
